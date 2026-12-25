@@ -17,7 +17,13 @@ I am rebuilding this profile as a portfolio of data and AI products built on pub
 - documentation and a runnable demo
 - a plain statement of what it does not do
 
-Releases will be listed here as they ship.
+### Colombian medicines catalog
+
+Colombia's official medicines register (INVIMA) as clean, versioned tables: over 36,000 registrations and 160,000 packages. A new snapshot is published after INVIMA updates its data, compared with the previous one.
+
+[Search it in your browser](https://juandavidalvarez9.github.io/colombia-medicines-catalog/) · [Code](https://github.com/juandavidalvarez9/colombia-medicines-catalog) · [PyPI](https://pypi.org/project/colombia-medicines-catalog/)
+
+Python, DuckDB, Parquet, GitHub Actions.
 
 ## Tools
 
